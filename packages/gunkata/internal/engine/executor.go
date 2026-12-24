@@ -564,7 +564,7 @@ func acpxArgs(spec execSpec, mcpFlags []string) []string {
 
 	for _, key := range slices.Sorted(maps.Keys(spec.options)) {
 		args = append(args,
-			"--config-option", key+"="+spec.options[key])
+			"--config-option", key+kvSep+spec.options[key])
 	}
 
 	return append(args, spec.prompt)
@@ -691,7 +691,7 @@ func executorEnv(home string, caches []string) []string {
 
 	for _, key := range inherited {
 		if value, ok := os.LookupEnv(key); ok {
-			env = append(env, key+"="+value)
+			env = append(env, key+kvSep+value)
 		}
 	}
 
@@ -714,7 +714,7 @@ func makeSharedCaches() ([]string, error) {
 			return nil, fmt.Errorf("create %s: %w", key, err)
 		}
 
-		env = append(env, key+"="+dir)
+		env = append(env, key+kvSep+dir)
 	}
 
 	return env, nil
