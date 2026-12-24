@@ -29,6 +29,7 @@ const MessageOutput = "message.md"
 const (
 	unset      = ""
 	emptyLen   = 0
+	allMatches = -1
 	minTimeout = 0
 	kindGroup  = 1
 	refGroup   = 2
@@ -548,7 +549,7 @@ func (job *Job) texts() []string {
 // validateRefs holds every placeholder the job uses to what the kata declares.
 func (k *Kata) validateRefs(job *Job) error {
 	text := strings.Join(job.texts(), "\n")
-	for _, groups := range placeholder.FindAllStringSubmatch(text, -1) {
+	for _, groups := range placeholder.FindAllStringSubmatch(text, allMatches) {
 		err := k.validateRef(job, groups[kindGroup], groups[refGroup])
 		if err != nil {
 			return err

@@ -24,9 +24,10 @@ import (
 const (
 	unset    = ""
 	emptyLen = 0
-	argvHead = 0 // the command in a step's argv
-	argvTail = 1 // its arguments
-	stepNum  = 1 // steps are numbered from one in failures
+	kvSep    = "=" // joins a key to its value
+	argvHead = 0   // the command in a step's argv
+	argvTail = 1   // its arguments
+	stepNum  = 1   // steps are numbered from one in failures
 	jobFmt   = "job %q: %w"
 )
 
