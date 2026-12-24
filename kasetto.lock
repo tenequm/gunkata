@@ -1,16 +1,16 @@
-version: 3
+version: 4
 skills:
   https://github.com/tenequm/skills::acpx-faq:
     destination: .claude/skills/acpx-faq,.agents/skills/acpx-faq
-    hash: 1ec934eed14b843eb979fb7ea90382d786fa1c943b4fbe1b480c696990bad758
+    hash: 743ddfb41f42af71a15608b4bb3cba4159a0bc098b0a504502111a3bf58230d9
     skill: acpx-faq
-    description: Run coding agents (codex, claude, agy) through the acpx ACP CLI - one-shot dispatch into named sessions you can watch live. Use before launching or prompting a subagent, or when a command fails, a session is missing, or a prompt is lost.
+    description: Run coding agents (codex, claude, agy) through the acpx ACP CLI - one-shot dispatch into named sessions you can watch live. Use before launching or prompting an acpx agent, or when an acpx command fails, a session is missing, or a prompt is lost.
     source: https://github.com/tenequm/skills
     source_revision: branch:main
     scope: project
   https://github.com/tenequm/skills::go-dev:
     destination: .claude/skills/go-dev,.agents/skills/go-dev
-    hash: eb00b4c39eb2cf5c18f05dd055df84c327f2fe8024d5976c5bf2da59bca8d39c
+    hash: eec119fedd293eed5e2e98cc08bf496e4dd7543d8746ed82da06bf7ded7eb5c6
     skill: go-dev
     description: Opinionated Go setup with golangci-lint v2, gofumpt, gotestsum, golang-migrate, and just. Use when starting a Go project, configuring lint, format, test, coverage or CI, writing a Justfile, wiring migrations, or leaving a Makefile workflow.
     source: https://github.com/tenequm/skills
